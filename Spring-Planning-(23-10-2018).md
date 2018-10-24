@@ -17,6 +17,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Adria  | Design the user register and login interface in android  |   
+| Lluis |  Design the tastes screens in android |  
+| Alba |  Design the allergies screens in android |  
+| Marc | Design the admin screen in angular |
