@@ -1,10 +1,11 @@
- # Daily Meeting: DD-MM-YYYY
+ # Daily Meeting: 24-10-2018
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Adria Bonet  | Developer  |
+| Lluis Oromí  | Developer  |
+| Alba Lamas  | Developer  |   
+| Marc Ribalta |  Scrum Master |  
 
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
