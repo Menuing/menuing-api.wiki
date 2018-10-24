@@ -17,7 +17,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Initialize angular project | _Marc_ | 24-10-2018|
-| T | Initialize android project | _Alba_ | 24-10-2018|
+| T | Initialize android project | _Alba and Lluis_ | 24-10-2018|
 | T | Create application logo | _Adria_ | 25-10-2018|
 | D | Assign tasks to the team | _Team_ | 24-10-2018|
 
