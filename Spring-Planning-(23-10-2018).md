@@ -2,9 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Adria Bonet  | Developer  |
+| Lluis Oromí  | Developer  |
+| Alba Lamas  | Developer  |   
+| Marc Ribalta |  Scrum Master |
 
 
 ## Spring Planing Overview
@@ -14,7 +15,7 @@
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
-| Team Member  | Overall Task Desription  |  
+| Team Member  | Overall Task Description  |  
 |---|---|
 | XXXXX  | Task Description  |   
 | XXXXX |  Task Description |  
