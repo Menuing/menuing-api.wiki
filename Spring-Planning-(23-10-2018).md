@@ -10,7 +10,7 @@
 
 ## Spring Planing Overview
 
-![Kanban sprint planning 1](https://imgur.com/9BC3rOJ)
+[Kanban sprint planning 1](https://imgur.com/9BC3rOJ)
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
