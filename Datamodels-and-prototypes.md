@@ -1,4 +1,4 @@
-# Datamodels and prototype
+# Datamodels and prototypes
 
 ## Datamodels of the servers
 The first design for the database structure is:
