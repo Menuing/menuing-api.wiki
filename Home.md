@@ -1,7 +1,7 @@
 # Menuing
 
 ## Datamodels and prototypes
-
+[Datamodels and prototypes](https://github.com/Menuing/menuing-api/wiki/Datamodels-and-prototypes)
 
 ## Sprint Planning
 [Spring Planning (23 10 2018)](https://github.com/Menuing/menuing-api/wiki/Spring-Planning-(23-10-2018))
