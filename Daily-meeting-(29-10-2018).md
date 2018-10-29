@@ -1,4 +1,4 @@
- # Daily Meeting: 25-10-2018
+ # Daily Meeting: 29-10-2018
 
 | Assistant  | Role  |  
 |---|---|
@@ -18,11 +18,11 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | _Design of profile screens_ | _Marc_ | 25-10-2018|
-| T | _End the issue unended_ | _Alba_ | 25-10-2018|
-| T | _Main pages of the android_ | _Adria_ | 25-10-2018|
-| T | _Redo the issue in a new git clone project_ | _Lluis_ | 25-10-2018|
-| D | _Do the frontend part as in the prototypes_ | _Team_ | 25-10-2018|
+| T | _Design of profile screens_ | _Marc_ | 29-10-2018|
+| T | _End the issue unended_ | _Alba_ | 29-10-2018|
+| T | _Main pages of the android_ | _Adria_ | 29-10-2018|
+| T | _Redo the issue in a new git clone project_ | _Lluis_ | 29-10-2018|
+| D | _Do the frontend part as in the prototypes_ | _Team_ | 29-10-2018|
 
 T: Task
 D: Decision
