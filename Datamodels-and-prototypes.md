@@ -7,3 +7,7 @@ The first design for the database structure is:
 ## Android prototype
 The android prototype was done by using invision:
 [Android application design](https://invis.io/2YORSEF6GPW)
+
+## Admin interface
+The admin interface already contains a first view prototype:
+[Admin interface](https://menuing.github.io/menuing-admin-interface/login)
