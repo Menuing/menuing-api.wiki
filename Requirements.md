@@ -1,4 +1,4 @@
-**Alert:** This product backlog is a simple idea of what is going to be implemented,the functionalities are not specified yet.
+**Alert:** This requirements are a simple idea of what is going to be implemented, not specified yet.
 
 1. User log in
 2. User register
