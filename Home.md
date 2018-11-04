@@ -1,7 +1,7 @@
 # Menuing
 
-## Product backlog
-[Product backlog](https://github.com/Menuing/menuing-api/wiki/Product-Backlog)
+## Requirements
+[Requirements](https://github.com/Menuing/menuing-api/wiki/Requirements)
 
 ## Datamodels and prototypes
 [Datamodels and prototypes](https://github.com/Menuing/menuing-api/wiki/Datamodels-and-prototypes)
