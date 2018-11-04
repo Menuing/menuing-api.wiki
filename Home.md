@@ -1,5 +1,8 @@
 # Menuing
 
+## Product backlog
+[Product backlog](https://github.com/Menuing/menuing-api/wiki/Product-Backlog)
+
 ## Datamodels and prototypes
 [Datamodels and prototypes](https://github.com/Menuing/menuing-api/wiki/Datamodels-and-prototypes)
 
