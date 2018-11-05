@@ -12,9 +12,9 @@
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![Burndown](https://i.imgur.com/hQy46px.png)
 
-[DESCRIPTION GOES HERE]
+[Marc: The burndown was going slow the first days because the team did the prototype and datamodel. After that, the team worked smoothly and without problems.]
 
 
 ## Burn-up (Velocity) Graph
