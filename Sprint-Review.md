@@ -1,12 +1,13 @@
-# Sprint Review Title (DD-MM-YYYY)
+# Sprint Review Title (5-11-2018)
 
 ## Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
+| Documentation  | Datamodel, user stories, platform architecture, requirements... | Yes |
+| Invision prototype |  Visual representation of the android prototype/mockup |  Yes |
+| Android application GUI |  Create the views of the android application |  Yes |
+| Web application GUI | Create the views of the android application |  Yes |
 
 ## Burn-down Graph
 
@@ -25,8 +26,8 @@
 
 For the conclusions we need to reflect improvement points reflected by our customer. 
 
-| Client Improvement  | Description |  
+| Client Improvement  | Description |
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Change the shopping list functionality | The list should be dynamic and appear only in the meal screen |
+| Decide ingredient prices  |  The team must define a price scale for the ingredients |
+| Change search by price | The search by price must request a price scale to get the recipes |
