@@ -10,19 +10,16 @@
 
 ## Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
 ![Burndown](https://i.imgur.com/hQy46px.png)
 
-[Marc: The burndown was going slow the first days because the team did the prototype and datamodel. After that, the team worked smoothly and without problems.]
+*Marc: The burndown was going slow the first days because the team did the prototype and datamodel. After that, the team worked smoothly and without problems.*
 
 
 ## Burn-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 ![BurnUp](https://i.imgur.com/bX1kh9A.png)
 
-[In this sprint the main issues completed were features, with few encountered bugs and finally documentation issues.]
+*Marc: In this sprint the main issues completed were features, with few encountered bugs and finally documentation issues.*
 
 ## Client Improvements 
 
