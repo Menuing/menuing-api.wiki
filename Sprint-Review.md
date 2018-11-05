@@ -20,9 +20,9 @@
 ## Burn-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![BurnUp](https://i.imgur.com/bX1kh9A.png)
 
-[DESCRIPTION GOES HERE]
+[In this sprint the main issues completed were features, with few encountered bugs and finally documentation issues.]
 
 ## Client Improvements 
 
