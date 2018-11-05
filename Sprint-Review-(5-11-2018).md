@@ -16,7 +16,7 @@
 *Marc: The burndown was going slow the first days because the team did the prototype and datamodel. After that, the team worked smoothly and without problems.*
 
 
-## Burn-up (Velocity) Graph
+## Burn-up (Report) Graph
 
 ![BurnUp](https://i.imgur.com/x6Zsw6C.png)
 
