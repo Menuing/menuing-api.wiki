@@ -20,7 +20,7 @@
 
 ![BurnUp](https://i.imgur.com/x6Zsw6C.png)
 
-*Marc: In this sprint the main issues completed were features, with few encountered bugs and finally documentation issues.*
+*Marc: In this sprint the main issues completed were features, with few encountered bugs and finally documentation issues. We had a slow start of sprint, we should solve it the next ones.*
 
 ## Client Improvements 
 
