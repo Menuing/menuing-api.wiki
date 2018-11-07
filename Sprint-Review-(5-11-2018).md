@@ -31,3 +31,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Change the shopping list functionality | The list should be dynamic and appear only in the meal screen |
 | Decide ingredient prices  |  The team must define a price scale for the ingredients |
 | Change search by price | The search by price must request a price scale to get the recipes |
+| Improve the user profile screen | Inform the user about his personal information treatment. Also, consider not showing the phone number in the profile screen |
+| Contact admins | The contact admins should redirect into a mailto |
