@@ -10,14 +10,14 @@
 
 ## Spring Planning Overview
 
-![kanban](https://i.imgur.com/9BC3rOJ.png)
+![kanban](https://image.ibb.co/mzhLCq/Screenshot-2.png)
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Adria  | Do the buttons visual design and part of the android views |   
-| Lluis |  Design the views in Android and help with the logical part |
-| Alba | Design the views in Android and help Adria with the buttons visual design |  
-| Marc | Design the angular webclient pages, profile views in android and review the PR |
+| Adria  | Implement all the login functionality into the Android app |   
+| Lluis |  Implement all the register functionality into the Android app |
+| Alba | Implement all the admin login functionality into the administration web |  
+| Marc | Set up the API |
