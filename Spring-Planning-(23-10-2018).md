@@ -1,4 +1,4 @@
-# Sprint Planing Title (23-10-2018)
+# Sprint Planning (23-10-2018)
 
 | Assistant  | Role  |  
 |---|---|
