@@ -17,7 +17,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Adria  | Design the user register and login interface in android  |   
-| Lluis |  Design the tastes screens in android |  
-| Alba |  Design the allergies screens in android |  
-| Marc | Design the admin screen in angular |
+| Adria  | Do the buttons visual design and part of the android views |   
+| Lluis |  Design the views in android and help with the logical part |
+| Alba | Design the views in android and help adria with the buttons visual design |  
+| Marc | Design the angular webclient pages, profile views in android and review the PR |
