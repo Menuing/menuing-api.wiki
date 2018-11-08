@@ -5,7 +5,7 @@
 | Adria Bonet  | Developer  |
 | Lluis Oromí  | Developer  |
 | Marc Ribalta | Developer  |   
-| Alba Lamas   |  Scrum Master |
+| Alba Lamas   | Scrum Master |
 
 
 ## Spring Planning Overview
@@ -17,7 +17,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Adria  | Implement all the login functionality into the Android app |   
-| Lluis |  Implement all the register functionality into the Android app |
-| Alba | Implement all the admin login functionality into the administration web |  
-| Marc | Set up the API |
+| Adria  | Implement all the logic functionality into the Android app |   
+| Lluis |  Implement all the logic functionality into the Android app |
+| Alba | Transversal role to help all the team members with their actions and Scrum Master job |  
+| Marc | Set up the API, define the REST architecture and code some endpoints  |
