@@ -22,7 +22,7 @@
 
 [Daily meeting 2 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(2-11-2018))
 
-[Daily meeting 12 11 2018](https://github.com/Menuing/menuing-api/wiki/Sprint-Planning-(12-11-2018))
+[Daily meeting 12 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-Meeting-(12-11-2018))
 
 
 ## Sprint Reviews
