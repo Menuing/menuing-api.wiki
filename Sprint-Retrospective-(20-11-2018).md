@@ -11,8 +11,8 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Adrià Bonet  | It's necessary to improve my git knowledge a little bit more  |   
-| Lluís Oromí | As Adrià, I need to improve my git knowledge a little bit more |  
+| Adrià Bonet  | I have improved my git knowledge, but I need to refine it a little bit more  |   
+| Lluís Oromí | I should learn angular, basically front-end development |  
 | Alba Lamas | Learn more angular |
 | Marc Ribalta | It is needed to improve the API implementation and to refactor code |
 
