@@ -18,7 +18,7 @@
 
 ## Burn-up (Release) Graph
 
-![BurnUp]()
+![BurnUp](https://i.imgur.com/lkME4iC.png)
 
 *Alba: *
 
