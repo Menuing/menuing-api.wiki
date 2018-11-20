@@ -3,9 +3,9 @@
 | Assistant  | Role  |  
 |---|---|
 | Adrià Bonet | Developer  |  
-| Alba Lamas | Developer |
+| Alba Lamas | Scrum master |
 | Lluís Oromí | Developer |
-| Marc Ribalta | Scrum Master |  
+| Marc Ribalta | Developer |  
 
 ## Retrospective Overview 
 
