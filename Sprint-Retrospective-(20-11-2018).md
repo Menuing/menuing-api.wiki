@@ -20,7 +20,7 @@
 
 | Action  | Description |  
 |---|---|
-| Learn more git | The team must read this [git guide](https://github.com/mrg20/git-guide-for-dummies) |
+| Learn more git | The team need to pay attention to the git actions |
 | Refactor code | To refactor code |  
 
 ## Next Sprint Team Organization
