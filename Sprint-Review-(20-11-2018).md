@@ -11,7 +11,7 @@
 
 ## Burn-down Graph
 
-![Burndown]()
+![Burndown](https://i.imgur.com/T7E33Am.png)
 
 *Alba: *
 
