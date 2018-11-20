@@ -35,3 +35,4 @@
 
 ## Sprint Retrospective
 [Sprint Retrospective (5 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Retrospective-(5-11-2018))
+[Sprint Retrospective (20 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Retrospective-(20-11-2018))
