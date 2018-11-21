@@ -11,6 +11,8 @@
 
 [Sprint Planning (07 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Planning-(07-11-2018))
 
+[Sprint Planning (21-11-2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Planning-(21-11-2018))
+
 ## Daily Meetings
 [Daily meeting 24 10 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(24-10-2018))
 
