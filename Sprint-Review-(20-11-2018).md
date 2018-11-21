@@ -30,3 +30,4 @@ For the conclusions we need to reflect improvement points reflected by our custo
 |---|---|
 | Make a search filter in allergies screen. | It will be more usable. |
 | Rethink about "my tastes" functionality. | We were thinking about call it "my dislikes" because it will be more comfortable for users and us. |
+| Improve front end | Improve the front end style and the show ingredients as tags |
