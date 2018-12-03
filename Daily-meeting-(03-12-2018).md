@@ -17,7 +17,7 @@
 |---|---|---|---|
 | T | _Make the machine learning algorithm_ | _Marc_ | 05-12-2018|
 | T | _Make more beautiful and usable front-end in the admin page_ | _Alba_ | 05-12-2018|
-| T | _API method for optimizing tastes and allergies_ | _Adria_ | 03-12-2018|
+| T | _Show recipes in the APP_ | _Adria_ | 03-12-2018|
 | T | _Rank a recipe_ | _Lluis_ | 03-12-2018|
 
 T: Task
