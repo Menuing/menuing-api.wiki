@@ -25,10 +25,12 @@
 
 ## Client Improvements 
 
-For the conclusions we need to reflect improvement points reflected by our customer. 
+For the conclusions, we need to reflect improvement points reflected by our customer. 
 
 | Client Improvement  | Description |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Calculate the preferred recipes for the user, not in real time | Now we have problems loading the page, because it prepares the recipe in real time. |
+| Black screen when recharging any screen that interacts with the API | When a user enters to an screen that interacts with API twice or more, it shows a black screen. |
+| Register should charge the user that has been registered and not the previous logged. | Actually it loads the previous user. |
+| Register should redirect to tastes screen. | It will be more usable. |
+| Say that server is down when a 404 error from the HTTP request. | Actually it shows an ugly and black screen. |
