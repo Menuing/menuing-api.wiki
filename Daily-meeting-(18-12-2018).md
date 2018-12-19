@@ -1,4 +1,4 @@
-# Daily Meeting: 12-12-2018
+# Daily Meeting: 18-12-2018
 
 | Assistant  | Role  |  
 |---|---|
