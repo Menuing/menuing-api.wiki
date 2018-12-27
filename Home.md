@@ -54,7 +54,7 @@
 
 [Daily meeting 19 12 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(19-12-2018))
 
-[Daily meeting 19 12 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(21-12-2018))
+[Daily meeting 21 12 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(21-12-2018))
 
 [Daily meeting 26 12 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(26-12-2018))
 
