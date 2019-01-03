@@ -22,9 +22,9 @@
 
 [Daily meeting 30 10 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(30-10-2018))
 
-[Daily meeting 1 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(1-11-2018))
+[Daily meeting 01 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(1-11-2018))
 
-[Daily meeting 2 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(2-11-2018))
+[Daily meeting 02 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(2-11-2018))
 
 [Daily meeting 12 11 2018](https://github.com/Menuing/menuing-api/wiki/Daily-Meeting-(12-11-2018))
 
@@ -63,14 +63,14 @@
 [Daily meeting 03 01 2019](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(03-01-2019))
 
 ## Sprint Reviews
-[Sprint Review (5 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Review-(5-11-2018))
+[Sprint Review (05 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Review-(5-11-2018))
 
 [Sprint Review (20 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Review-(20-11-2018))
 
 [Sprint Review (10 12 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Review-(10-12-2018))
 
 ## Sprint Retrospective
-[Sprint Retrospective (5 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Retrospective-(5-11-2018))
+[Sprint Retrospective (05 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Retrospective-(5-11-2018))
 
 [Sprint Retrospective (20 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Retrospective-(20-11-2018))
 
