@@ -1,4 +1,4 @@
-# Sprint Retrospective (10-12-2018)
+# Sprint Retrospective (09-01-2019)
 
 | Assistant  | Role  |  
 |---|---|
