@@ -69,6 +69,8 @@
 
 [Sprint Review (10 12 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Review-(10-12-2018))
 
+[Sprint Review (09 01 2019)](https://github.com/Menuing/menuing-api/wiki/Sprint-Review-(09-01-2019))
+
 ## Sprint Retrospective
 [Sprint Retrospective (05 11 2018)](https://github.com/Menuing/menuing-api/wiki/Sprint-Retrospective-(5-11-2018))
 
