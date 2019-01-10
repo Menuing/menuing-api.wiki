@@ -27,5 +27,5 @@ For the conclusions, we need to reflect improvement points reflected by our cust
 | Client Improvement  | Description |
 |---|---|
 | Ingredient, button | It is bad writen. |
-| Limitations in history and starts| Now, it shows all the consulted recipes. Is better to limit the number and show only the recipes the user want. |
+| Limitations in history and stars| Now, it shows all the consulted recipes. Is better to limit the number and show only the recipes the user want. |
 | Help page| There are some functionalities that are difficult to understand for the user. |
